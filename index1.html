@@ -181,7 +181,7 @@ textarea{resize:vertical}
     </div></div>
     <div class="field"><label for="blessing">A blessing (optional)</label><textarea id="blessing" rows="2" placeholder="A few words for the couple..."></textarea></div>
     <button class="btn primary send" type="submit">➤ Send RSVP on WhatsApp</button>
-    <p class="note">RSVPs go to +91 90480 74380 on WhatsApp</p>
+    <p class="note">RSVPs go to +91 9946484765 on WhatsApp</p>
   </form>
 </section>
 
@@ -207,7 +207,7 @@ document.getElementById('rsvpForm').addEventListener('submit',e=>{
  const attendance=document.querySelector('input[name="attendance"]:checked').value;
  const blessing=document.getElementById('blessing').value.trim();
  const message=`Hello! RSVP for Amal & Jaina’s wedding on 18 January 2027.\nName: ${name}\nResponse: ${attendance}\nNumber of guests: ${guests}\nBlessing: ${blessing||'—'}`;
- window.open('https://wa.me/919048074380?text='+encodeURIComponent(message),'_blank','noopener');
+ window.open('https://wa.me/919946484765?text='+encodeURIComponent(message),'_blank','noopener');
 });
 const ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Amal and Jaina//Wedding//EN','CALSCALE:GREGORIAN','BEGIN:VEVENT','UID:amal-jaina-20270118@example.com','DTSTART;TZID=Asia/Kolkata:20270118T160000','DTEND;TZID=Asia/Kolkata:20270118T203000','SUMMARY:Wedding of Amal & Jaina','LOCATION:St. Joseph’s Church and St. Joseph’s Parish Hall, Aloor','DESCRIPTION:Wedding ceremony at 4:00 PM and reception at 7:00 PM.','END:VEVENT','END:VCALENDAR'].join('\r\n');
 const blob=new Blob([ics],{type:'text/calendar;charset=utf-8'}),calUrl=URL.createObjectURL(blob),cal=document.getElementById('calendar');cal.href=calUrl;cal.download='Amal-and-Jaina-Wedding.ics';
